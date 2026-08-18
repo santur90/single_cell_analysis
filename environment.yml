@@ -1,0 +1,15 @@
+name: single-cell
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base
+  - r-seurat
+  - r-ggplot2
+  - r-patchwork
+  - r-igraph
+  - r-rann
+  - r-matrix
+  - r-data.table
+  - r-optparse
+  - bioconductor-singlecellexperiment
